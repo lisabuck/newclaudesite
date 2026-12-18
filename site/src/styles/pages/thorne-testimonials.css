@@ -261,3 +261,13 @@ thorne-testimonials .lm-date{font-size:14px;color:#7a746e}
   thorne-testimonials .lm-name,thorne-testimonials .lm-date{font-size:15px}
 }
 thorne-testimonials .lm-more{margin-top:34px}
+/* Most Trusted 2026 winners badge and title */
+thorne-testimonials .lm-award{display:flex;align-items:center;gap:28px;margin-bottom:40px}
+thorne-testimonials .lm-badge{width:120px;height:120px;flex-shrink:0;display:block}
+thorne-testimonials .lm-award-t{margin:0;font-weight:400;font-size:clamp(22px,1.9vw,28px);line-height:1.35;letter-spacing:-.01em;color:#393533;max-width:24em}
+thorne-testimonials .lm-award-t span{color:#7a746e;white-space:nowrap}
+@media(max-width:750px){
+  thorne-testimonials .lm-award{gap:18px;margin-bottom:32px}
+  thorne-testimonials .lm-badge{width:88px;height:88px}
+  thorne-testimonials .lm-award-t{font-size:20px}
+}
