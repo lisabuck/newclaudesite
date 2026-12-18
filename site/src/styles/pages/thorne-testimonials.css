@@ -241,3 +241,22 @@ thorne-testimonials .card-grid .v-item video{ flex:1; height:100%; min-height:0;
 thorne-testimonials .tg-morelink{ margin:34px 0 0; }
 thorne-testimonials .tg-morelink a{ font-size:14px; font-weight:400; letter-spacing:.26em; text-transform:uppercase; color:#393533; text-decoration:none; border-bottom:1px solid #393533; padding-bottom:4px; }
 thorne-testimonials .tg-morelink a:hover{ color:#7a746e; border-bottom-color:#7a746e; }
+
+/* latest independent Most Trusted reviews, above the research band */
+thorne-testimonials .latest-mt{padding-top:64px}
+thorne-testimonials .latest-mt h2{font-weight:300;font-size:clamp(30px,2.4vw,40px);line-height:1.22;letter-spacing:-.025em;color:#393533;padding-bottom:28px;border-bottom:1px solid #c8c3bb}
+thorne-testimonials .lm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px;align-items:stretch}
+thorne-testimonials .lm-card{background:#F2F0ED;padding:32px 32px 28px;display:flex;flex-direction:column;min-width:0}
+thorne-testimonials .lm-stars{margin:0 0 18px;font-size:20px;letter-spacing:.18em;line-height:1;color:#B08D57}
+thorne-testimonials .lm-quote{margin:0 0 26px;font-size:18px;line-height:1.7;color:#393533}
+thorne-testimonials .lm-meta{margin:auto 0 0;padding-top:16px;border-top:1px solid #c8c3bb;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
+thorne-testimonials .lm-name{font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#393533}
+thorne-testimonials .lm-date{font-size:14px;color:#7a746e}
+@media(max-width:1024px){thorne-testimonials .lm-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media(max-width:750px){
+  thorne-testimonials .latest-mt{padding-top:48px;padding-bottom:48px}
+  thorne-testimonials .lm-grid{grid-template-columns:1fr}
+  thorne-testimonials .lm-card{padding:28px 24px 24px}
+  thorne-testimonials .lm-quote{font-size:19px}
+  thorne-testimonials .lm-name,thorne-testimonials .lm-date{font-size:15px}
+}
